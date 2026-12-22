@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/VidFlixApp/my-plugins/main/MovieBoxProvider.cs3",
+    "status": 1,
+    "version": 49,
+    "apiVersion": 1,
+    "name": "MovieBox",
+    "internalName": "MovieBoxProvider",
+    "authors": ["Curated"],
+    "description": "Cleaned MovieBox provider",
+    "repositoryUrl": "https://github.com/VidFlixApp/my-plugins",
+    "tvTypes": ["Movie", "TvSeries"],
+    "language": "en",
+    "iconUrl": null,
+    "fileSize": 353309,
+    "fileHash": "sha256-9ce1be1b35d57a11cb8016634de5882e48f9ade7c29757fb9bedae04f21e423c"
+  },
+   {
+    "url": "https://raw.githubusercontent.com/VidFlixApp/my-plugins/main/Toonix.cs3",
+    "status": 1,
+    "version": 11,
+    "apiVersion": 1,
+    "name": "Toonix",
+    "internalName": "Toonix",
+    "authors": ["Curated"],
+    "description": "Cleaned Toonix provider",
+    "repositoryUrl": "https://github.com/VidFlixApp/my-plugins",
+    "tvTypes": ["Cartoon", "Anime"],
+    "language": "hi",
+    "iconUrl": null,
+    "fileSize": 78926,
+    "fileHash": "sha256-2dd483c74047f426288efc1e043ed75c2f2cbe9e52d9fdfdac99410dbb4408a9"
+  },
+   {
+    "url": "https://raw.githubusercontent.com/VidFlixApp/my-plugins/main/VidFlixLive.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "Live TV",
+    "internalName": "VidFlixLive",
+    "authors": ["VidFlix"],
+    "description": "Self-hosted dynamic Live TV provider",
+    "repositoryUrl": "https://github.com/VidFlixApp/my-plugins",
+    "tvTypes": ["Live"],
+    "language": "hi",
+    "iconUrl": null,
+    "fileSize": 35521,
+    "fileHash": "sha256-3ce68b5669049de243383da5fd3084600408d0ba96114711e365cce717cb360f"
+  }
+]

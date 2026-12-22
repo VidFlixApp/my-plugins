@@ -1,0 +1,8 @@
+{
+  "name": "VidFlix",
+  "description": "Cleaned and SHA-256 verified plugins",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/VidFlixApp/my-plugins/main/plugins.json"
+  ]
+}
