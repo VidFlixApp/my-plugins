@@ -18,7 +18,7 @@
    {
     "url": "https://raw.githubusercontent.com/VidFlixApp/my-plugins/main/Toonix.cs3",
     "status": 1,
-    "version": 11,
+    "version":  12,
     "apiVersion": 1,
     "name": "Toonix",
     "internalName": "Toonix",
@@ -28,8 +28,8 @@
     "tvTypes": ["Cartoon", "Anime"],
     "language": "hi",
     "iconUrl": null,
-    "fileSize": 78926,
-    "fileHash": "sha256-2dd483c74047f426288efc1e043ed75c2f2cbe9e52d9fdfdac99410dbb4408a9"
+    "fileSize": 78955,
+    "fileHash": "sha256-e190d5b1d014f4525eefafee7bf7db2c936c8e2d2f2ae7689682999dcfcc6965"
   },
    {
     "url": "https://raw.githubusercontent.com/VidFlixApp/my-plugins/main/VidFlixLive.cs3",
